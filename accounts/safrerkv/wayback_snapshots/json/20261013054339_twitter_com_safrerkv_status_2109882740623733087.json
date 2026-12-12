@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109382744794914816"
+      ],
+      "media_source_tweet_id": [
+        "2109382750889296167"
+      ]
+    },
+    "author_id": "2070858923431825408",
+    "conversation_id": "2109882740623733087",
+    "created_at": "2026-10-13T05:43:39.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T06:43:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109882740623733087"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2040012390930972672",
+          "start": 3,
+          "username": "raincandyzu_u"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/kh5QslCK1Z",
+          "end": 42,
+          "expanded_url": "https://x.com/raincandyzu_u/status/2109382750889296167/photo/1",
+          "media_key": "3_2109382744794914816",
+          "start": 19,
+          "url": "https://t.co/kh5QslCK1Z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109882740623733087",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2109382744794914816"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 559
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109382750889296167",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @raincandyzu_u: https://t.co/kh5QslCK1Z"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1104,
+        "media_key": "3_2109382744794914816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUYIbi7W4AAT43N.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109382744794914816"
+          ],
+          "media_source_tweet_id": [
+            "2109382750889296167"
+          ]
+        },
+        "author_id": "2070858923431825408",
+        "conversation_id": "2109882740623733087",
+        "created_at": "2026-10-13T05:43:39.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:43:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109882740623733087"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2040012390930972672",
+              "start": 3,
+              "username": "raincandyzu_u"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/kh5QslCK1Z",
+              "end": 42,
+              "expanded_url": "https://x.com/raincandyzu_u/status/2109382750889296167/photo/1",
+              "media_key": "3_2109382744794914816",
+              "start": 19,
+              "url": "https://t.co/kh5QslCK1Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109882740623733087",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109382744794914816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 559
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109382750889296167",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @raincandyzu_u: https://t.co/kh5QslCK1Z"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109382744794914816"
+          ]
+        },
+        "author_id": "2040012390930972672",
+        "conversation_id": "2109382750889296167",
+        "created_at": "2026-10-11T20:36:52.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T21:36:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109382750889296167"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kh5QslCK1Z",
+              "end": 23,
+              "expanded_url": "https://x.com/raincandyzu_u/status/2109382750889296167/photo/1",
+              "media_key": "3_2109382744794914816",
+              "start": 0,
+              "url": "https://t.co/kh5QslCK1Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109382750889296167",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109382744794914816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 279,
+          "impression_count": 23362,
+          "like_count": 3924,
+          "quote_count": 4,
+          "reply_count": 0,
+          "retweet_count": 559
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "https://t.co/kh5QslCK1Z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T13:18:02.000Z",
+        "description": "💊｜🔪✋🏻🩸｜重抑重焦｜梦想是当心理委员 ｜友跨｜\n我叫相融       和我聊天：https://t.co/tpi8Vbpwcz\n                         tg群聊↓   主人@shunyuQAQ\n                        想和我扩列互fo可以私信我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 101,
+                "username": "shunyuQAQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiangrongTvT",
+                "end": 65,
+                "expanded_url": "https://t.me/xiangrongTvT",
+                "start": 42,
+                "url": "https://t.co/tpi8Vbpwcz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+6MOIrdnz1xcxM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+6MOIrdnz1xcxMjVl",
+                "start": 0,
+                "url": "https://t.co/1Djqu66g7u"
+              }
+            ]
+          }
+        },
+        "id": "2070858923431825408",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋楼顶",
+        "most_recent_tweet_id": "2109882740623733087",
+        "name": "🎀超絶最かわ🎀てんしちゃん",
+        "pinned_tweet_id": "2108174277392703642",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070858923431825408/1791457178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072540027268280320/nrwLJmD1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1743,
+          "following_count": 2088,
+          "like_count": 9571,
+          "listed_count": 1,
+          "media_count": 808,
+          "tweet_count": 3895
+        },
+        "url": "https://t.co/1Djqu66g7u",
+        "username": "safrerkv",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-03T10:24:12.000Z",
+        "description": "your angel 𖹭",
+        "id": "2040012390930972672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109839166385086678",
+        "name": "☁️ ρυρ zᶻ",
+        "pinned_tweet_id": "2102808396797989245",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040012390930972672/1784790789",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094072924655267840/vaOo08sN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1728,
+          "following_count": 284,
+          "like_count": 13252,
+          "listed_count": 8,
+          "media_count": 427,
+          "tweet_count": 8578
+        },
+        "url": "",
+        "username": "raincandyzu_u",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

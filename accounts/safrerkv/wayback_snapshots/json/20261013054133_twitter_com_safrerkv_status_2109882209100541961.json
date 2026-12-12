@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109625251319746560"
+      ],
+      "media_source_tweet_id": [
+        "2109625257728582070"
+      ]
+    },
+    "author_id": "2070858923431825408",
+    "conversation_id": "2109882209100541961",
+    "created_at": "2026-10-13T05:41:33.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T06:41:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109882209100541961"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 50,
+          "start": 30,
+          "tag": "NEEDY_GIRL_OVERDOSE"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1984554560502071296",
+          "start": 3,
+          "username": "osiera_cos"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hwLJIBac8F",
+          "end": 74,
+          "expanded_url": "https://x.com/osiera_cos/status/2109625257728582070/photo/1",
+          "media_key": "3_2109625251319746560",
+          "start": 51,
+          "url": "https://t.co/hwLJIBac8F"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109882209100541961",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2109625251319746560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109625257728582070",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @osiera_cos: ⚠︎Cosplay／🧬\n\n #NEEDY_GIRL_OVERDOSE https://t.co/hwLJIBac8F"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1793,
+        "media_key": "3_2109625251319746560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbk_SIbkAArymY.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109625251319746560"
+          ],
+          "media_source_tweet_id": [
+            "2109625257728582070"
+          ]
+        },
+        "author_id": "2070858923431825408",
+        "conversation_id": "2109882209100541961",
+        "created_at": "2026-10-13T05:41:33.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:41:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109882209100541961"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 50,
+              "start": 30,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1984554560502071296",
+              "start": 3,
+              "username": "osiera_cos"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hwLJIBac8F",
+              "end": 74,
+              "expanded_url": "https://x.com/osiera_cos/status/2109625257728582070/photo/1",
+              "media_key": "3_2109625251319746560",
+              "start": 51,
+              "url": "https://t.co/hwLJIBac8F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109882209100541961",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2109625251319746560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109625257728582070",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @osiera_cos: ⚠︎Cosplay／🧬\n\n #NEEDY_GIRL_OVERDOSE https://t.co/hwLJIBac8F"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109625251319746560"
+          ]
+        },
+        "author_id": "1984554560502071296",
+        "conversation_id": "2109625257728582070",
+        "created_at": "2026-10-12T12:40:31.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T13:40:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109625257728582070"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 14,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hwLJIBac8F",
+              "end": 58,
+              "expanded_url": "https://x.com/osiera_cos/status/2109625257728582070/photo/1",
+              "media_key": "3_2109625251319746560",
+              "start": 35,
+              "url": "https://t.co/hwLJIBac8F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109625257728582070",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2109625251319746560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 2014,
+          "like_count": 268,
+          "quote_count": 4,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "⚠︎Cosplay／🧬\n\n #NEEDY_GIRL_OVERDOSE https://t.co/hwLJIBac8F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T13:18:02.000Z",
+        "description": "💊｜🔪✋🏻🩸｜重抑重焦｜梦想是当心理委员 ｜友跨｜\n我叫相融       和我聊天：https://t.co/tpi8Vbpwcz\n                         tg群聊↓   主人@shunyuQAQ\n                        想和我扩列互fo可以私信我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 101,
+                "username": "shunyuQAQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiangrongTvT",
+                "end": 65,
+                "expanded_url": "https://t.me/xiangrongTvT",
+                "start": 42,
+                "url": "https://t.co/tpi8Vbpwcz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+6MOIrdnz1xcxM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+6MOIrdnz1xcxMjVl",
+                "start": 0,
+                "url": "https://t.co/1Djqu66g7u"
+              }
+            ]
+          }
+        },
+        "id": "2070858923431825408",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋楼顶",
+        "most_recent_tweet_id": "2109882209100541961",
+        "name": "🎀超絶最かわ🎀てんしちゃん",
+        "pinned_tweet_id": "2108174277392703642",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070858923431825408/1791457178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072540027268280320/nrwLJmD1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1743,
+          "following_count": 2088,
+          "like_count": 9568,
+          "listed_count": 1,
+          "media_count": 808,
+          "tweet_count": 3893
+        },
+        "url": "https://t.co/1Djqu66g7u",
+        "username": "safrerkv",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-01T09:34:28.000Z",
+        "description": "cos🔰│重加工│18↓│敬語下手│呼びタメ🙆🏻‍♀️\nnmmn垢@osiera_nmmn\n🗝@aizen_1130\nDMの方でお写真送ってくれると助かります🙌🏻\nhttps://t.co/UImRc27FNO",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 33,
+                "username": "osiera_nmmn"
+              },
+              {
+                "end": 58,
+                "start": 47,
+                "username": "aizen_1130"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tiktok.com/@osiera__cos07…",
+                "end": 105,
+                "expanded_url": "https://www.tiktok.com/@osiera__cos0725?_r=1&_t=ZS-99AtfXl1zEe",
+                "start": 82,
+                "url": "https://t.co/UImRc27FNO"
+              }
+            ]
+          }
+        },
+        "id": "1984554560502071296",
+        "is_identity_verified": false,
+        "location": "next【こどコス】🌺🌴",
+        "most_recent_tweet_id": "2109858578966385025",
+        "name": "推しえら【コス垢】",
+        "pinned_tweet_id": "2096143605836783642",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984554560502071296/1791297996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092210338842484736/is_0yTkQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 458,
+          "following_count": 430,
+          "like_count": 7082,
+          "listed_count": 1,
+          "media_count": 155,
+          "tweet_count": 1483
+        },
+        "url": "",
+        "username": "osiera_cos",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

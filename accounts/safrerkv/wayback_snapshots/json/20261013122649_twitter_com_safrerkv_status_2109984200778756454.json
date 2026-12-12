@@ -1,0 +1,537 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2070858923431825408",
+    "conversation_id": "2109728964688388141",
+    "created_at": "2026-10-13T12:26:49.000Z",
+    "display_text_range": [
+      43,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T13:26:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109984200778756454"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "357539288",
+          "start": 0,
+          "username": "rin917_8964"
+        },
+        {
+          "end": 28,
+          "id": "243386940",
+          "start": 13,
+          "username": "AminoXx_killer"
+        },
+        {
+          "end": 42,
+          "id": "2067535566535815168",
+          "start": 29,
+          "username": "yumumu_msknb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109984200778756454",
+    "in_reply_to_user_id": "357539288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109728964688388141",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rin917_8964 @AminoXx_killer @yumumu_msknb 哇我必须要这个什么牛奶杯呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1208,
+        "media_key": "3_2109728926587346944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdDR-ma4AAoGT9.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2036,
+        "media_key": "3_2109728926260170752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdDR9YakAAOfM5.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109728926348275712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdDR9ta8AAmCzQ.jpg",
+        "width": 1536
+      },
+      {
+        "height": 296,
+        "media_key": "3_2109728926285352960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdDR9ea0AAE2jF.jpg",
+        "width": 228
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2070858923431825408",
+        "conversation_id": "2109728964688388141",
+        "created_at": "2026-10-13T12:26:49.000Z",
+        "display_text_range": [
+          43,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T13:26:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109984200778756454"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "357539288",
+              "start": 0,
+              "username": "rin917_8964"
+            },
+            {
+              "end": 28,
+              "id": "243386940",
+              "start": 13,
+              "username": "AminoXx_killer"
+            },
+            {
+              "end": 42,
+              "id": "2067535566535815168",
+              "start": 29,
+              "username": "yumumu_msknb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109984200778756454",
+        "in_reply_to_user_id": "357539288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109728964688388141",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rin917_8964 @AminoXx_killer @yumumu_msknb 哇我必须要这个什么牛奶杯呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109728926587346944",
+            "3_2109728926260170752",
+            "3_2109728926348275712",
+            "3_2109728926285352960"
+          ]
+        },
+        "author_id": "357539288",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109728964688388141",
+        "created_at": "2026-10-12T19:32:36.000Z",
+        "display_text_range": [
+          0,
+          168
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T20:32:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109728964688388141"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 90,
+              "id": "243386940",
+              "start": 75,
+              "username": "AminoXx_killer"
+            },
+            {
+              "end": 108,
+              "id": "2067535566535815168",
+              "start": 95,
+              "username": "yumumu_msknb"
+            }
+          ],
+          "urls": [
+            {
+              "description": "此群旨在正常讨论各类药物 以及情感方面 各类精神问题的治疗与沟通（不欢迎任何外星人 类人生物加入） 以及 一切除管理员交易自己小心 与本群无关 那些智力超常的人啊 认为已经熟悉了云和闪电的脾气 就不再迷惑 就不必了解自己 世界和他人 每天只管被微风吹拂 与猛虎谈情",
+              "display_url": "t.me/LuaHuaTangShui…",
+              "end": 145,
+              "expanded_url": "https://t.me/LuaHuaTangShuiJie/1",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2109115455579533313/Ghw_IRfK?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2109115455579533313/Ghw_IRfK?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 122,
+              "status": 200,
+              "title": "狸花糖水小街",
+              "unwound_url": "https://t.me/LuaHuaTangShuiJie/1",
+              "url": "https://t.co/WDOKH5pnBq"
+            },
+            {
+              "display_url": "pic.x.com/YJZUmiFPCp",
+              "end": 192,
+              "expanded_url": "https://x.com/rin917_8964/status/2109728964688388141/photo/1",
+              "media_key": "3_2109728926587346944",
+              "start": 169,
+              "url": "https://t.co/YJZUmiFPCp"
+            },
+            {
+              "display_url": "pic.x.com/YJZUmiFPCp",
+              "end": 192,
+              "expanded_url": "https://x.com/rin917_8964/status/2109728964688388141/photo/1",
+              "media_key": "3_2109728926260170752",
+              "start": 169,
+              "url": "https://t.co/YJZUmiFPCp"
+            },
+            {
+              "display_url": "pic.x.com/YJZUmiFPCp",
+              "end": 192,
+              "expanded_url": "https://x.com/rin917_8964/status/2109728964688388141/photo/1",
+              "media_key": "3_2109728926348275712",
+              "start": 169,
+              "url": "https://t.co/YJZUmiFPCp"
+            },
+            {
+              "display_url": "pic.x.com/YJZUmiFPCp",
+              "end": 192,
+              "expanded_url": "https://x.com/rin917_8964/status/2109728964688388141/photo/1",
+              "media_key": "3_2109728926285352960",
+              "start": 169,
+              "url": "https://t.co/YJZUmiFPCp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109728964688388141",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109728926587346944"
+          },
+          {
+            "media_key": "3_2109728926260170752"
+          },
+          {
+            "media_key": "3_2109728926348275712"
+          },
+          {
+            "media_key": "3_2109728926285352960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2423,
+          "like_count": 35,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "你们好喵！这里霖\n性别是末影人🍅🍅🍅\n可能有你想到的一切嗜好😨\n包容一切爱一切，欢迎大家和我玩呀！\n学生党住宿生，消息统一晚上回不闲聊喵orz\n工作号@AminoXx_killer \n小号：@yumumu_msknb \n糖水铺接手中，欢迎光临～https://t.co/WDOKH5pnBq\n⬛️⬛️⬜️🟪🟪⬜️⬛️⬜️🟪🟪⬜️⬛️⬛️ https://t.co/YJZUmiFPCp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T13:18:02.000Z",
+        "description": "💊｜🔪✋🏻🩸｜重抑重焦｜梦想是当心理委员 ｜友跨｜\n我叫相融       和我聊天：https://t.co/tpi8Vbpwcz\n                         tg群聊↓   主人@shunyuQAQ\n                        想和我扩列互fo可以私信我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 101,
+                "username": "shunyuQAQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiangrongTvT",
+                "end": 65,
+                "expanded_url": "https://t.me/xiangrongTvT",
+                "start": 42,
+                "url": "https://t.co/tpi8Vbpwcz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+6MOIrdnz1xcxM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+6MOIrdnz1xcxMjVl",
+                "start": 0,
+                "url": "https://t.co/1Djqu66g7u"
+              }
+            ]
+          }
+        },
+        "id": "2070858923431825408",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋楼顶",
+        "most_recent_tweet_id": "2109984200778756454",
+        "name": "🎀超絶最かわ🎀てんしちゃん",
+        "pinned_tweet_id": "2108174277392703642",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070858923431825408/1791457178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072540027268280320/nrwLJmD1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1744,
+          "following_count": 2087,
+          "like_count": 9628,
+          "listed_count": 1,
+          "media_count": 810,
+          "tweet_count": 3911
+        },
+        "url": "https://t.co/1Djqu66g7u",
+        "username": "safrerkv",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-08-18T14:39:37.000Z",
+        "description": "账号-19+ 这里是霖（完全病娇邪恶中2）\n- ✰*🎀 ੈ✩🍥✰*💗ੈ✩-\n互联网永生 同类fo/我是低龄糖逼，别和我计较了，\n宇宙级严重失眠 -12现役初中生\n^✟❀里号@yumumu_msknb❀\n工作号@AminoXx_killer\n❀姐姐大人@NEKONO14❀\n❀💞@woaiuai0721❀✟",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 86,
+                "username": "yumumu_msknb"
+              },
+              {
+                "end": 119,
+                "start": 104,
+                "username": "AminoXx_killer"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "NEKONO14"
+              },
+              {
+                "end": 150,
+                "start": 138,
+                "username": "woaiuai0721"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ii_rin/pix",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ii_rin/pix",
+                "start": 0,
+                "url": "https://t.co/dMn9bxVA8H"
+              }
+            ]
+          }
+        },
+        "id": "357539288",
+        "is_identity_verified": false,
+        "location": "你看看你身后",
+        "most_recent_tweet_id": "2109977163550347547",
+        "name": "传奇病娇18.霖",
+        "pinned_tweet_id": "2109728964688388141",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/357539288/1789783693",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106747764986265600/j8egGsOC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5896,
+          "following_count": 539,
+          "like_count": 4527,
+          "listed_count": 3,
+          "media_count": 239,
+          "tweet_count": 2526
+        },
+        "url": "https://t.co/dMn9bxVA8H",
+        "username": "rin917_8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-01-26T23:01:31.000Z",
+        "description": "详情tg@IiRin_0917",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/LuaHuaTangShui…",
+                "end": 23,
+                "expanded_url": "https://t.me/LuaHuaTangShuiJie/1",
+                "start": 0,
+                "url": "https://t.co/aFjWVDreYs"
+              }
+            ]
+          }
+        },
+        "id": "243386940",
+        "is_identity_verified": false,
+        "location": "🥺🥺",
+        "most_recent_tweet_id": "2109977417246966247",
+        "name": "数字清零（pcpy）",
+        "pinned_tweet_id": "2109114051532034531",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085969118986125312/0ARIqmGb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 122,
+          "following_count": 84,
+          "like_count": 59,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 9
+        },
+        "url": "https://t.co/aFjWVDreYs",
+        "username": "AminoXx_killer",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-18T09:11:58.000Z",
+        "description": "被摧毁的避难所\n开学不登\nMsk闹够了吧\n大号@rin917_8964\n最最最爱的姐姐大人@NEKONO14\n朱雨辰@woaiuai0721",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 23,
+                "username": "rin917_8964"
+              },
+              {
+                "end": 54,
+                "start": 45,
+                "username": "NEKONO14"
+              },
+              {
+                "end": 70,
+                "start": 58,
+                "username": "woaiuai0721"
+              }
+            ]
+          }
+        },
+        "id": "2067535566535815168",
+        "is_identity_verified": false,
+        "location": "躺在你身边",
+        "most_recent_tweet_id": "2093735062743536103",
+        "name": "这里只有小伊",
+        "pinned_tweet_id": "2075658366651613615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067535566535815168/1783709527",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083296124949938176/KIY_WS6A_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 194,
+          "following_count": 134,
+          "like_count": 148,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 253
+        },
+        "url": "",
+        "username": "yumumu_msknb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

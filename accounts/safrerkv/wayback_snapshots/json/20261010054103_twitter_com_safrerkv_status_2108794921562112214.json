@@ -1,0 +1,539 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2070858923431825408",
+    "conversation_id": "2108768591680098692",
+    "created_at": "2026-10-10T05:41:03.000Z",
+    "display_text_range": [
+      82,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T06:41:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108794921562112214"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2089890624392536064",
+          "start": 0,
+          "username": "friedricew2hvr"
+        },
+        {
+          "end": 23,
+          "id": "2085457755243167744",
+          "start": 16,
+          "username": "HR3EOO"
+        },
+        {
+          "end": 34,
+          "id": "1907319341248385024",
+          "start": 24,
+          "username": "tqtfdngjx"
+        },
+        {
+          "end": 51,
+          "id": "2106028205236682752",
+          "start": 35,
+          "username": "jzmyumikoudaiba"
+        },
+        {
+          "end": 64,
+          "id": "2020167685770739712",
+          "start": 52,
+          "username": "B_Sen114514"
+        },
+        {
+          "end": 81,
+          "id": "1817529169276026880",
+          "start": 65,
+          "username": "schale_12928345"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108794921562112214",
+    "in_reply_to_user_id": "2089890624392536064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108768591680098692",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@friedricew2hvr @HR3EOO @tqtfdngjx @jzmyumikoudaiba @B_Sen114514 @schale_12928345 哇这波还有我"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2958,
+        "media_key": "3_2108768579147444224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUPZ2ZmWsAAW1kk.jpg",
+        "width": 1872
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2070858923431825408",
+        "conversation_id": "2108768591680098692",
+        "created_at": "2026-10-10T05:41:03.000Z",
+        "display_text_range": [
+          82,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T06:41:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108794921562112214"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2089890624392536064",
+              "start": 0,
+              "username": "friedricew2hvr"
+            },
+            {
+              "end": 23,
+              "id": "2085457755243167744",
+              "start": 16,
+              "username": "HR3EOO"
+            },
+            {
+              "end": 34,
+              "id": "1907319341248385024",
+              "start": 24,
+              "username": "tqtfdngjx"
+            },
+            {
+              "end": 51,
+              "id": "2106028205236682752",
+              "start": 35,
+              "username": "jzmyumikoudaiba"
+            },
+            {
+              "end": 64,
+              "id": "2020167685770739712",
+              "start": 52,
+              "username": "B_Sen114514"
+            },
+            {
+              "end": 81,
+              "id": "1817529169276026880",
+              "start": 65,
+              "username": "schale_12928345"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108794921562112214",
+        "in_reply_to_user_id": "2089890624392536064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108768591680098692",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@friedricew2hvr @HR3EOO @tqtfdngjx @jzmyumikoudaiba @B_Sen114514 @schale_12928345 哇这波还有我"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108768579147444224"
+          ]
+        },
+        "author_id": "2089890624392536064",
+        "conversation_id": "2108768591680098692",
+        "created_at": "2026-10-10T03:56:25.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T04:56:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108768591680098692"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 27,
+              "id": "2085457755243167744",
+              "start": 20,
+              "username": "HR3EOO"
+            },
+            {
+              "end": 38,
+              "id": "1907319341248385024",
+              "start": 28,
+              "username": "tqtfdngjx"
+            },
+            {
+              "end": 55,
+              "id": "2106028205236682752",
+              "start": 39,
+              "username": "jzmyumikoudaiba"
+            },
+            {
+              "end": 65,
+              "id": "2070858923431825408",
+              "start": 56,
+              "username": "safrerkv"
+            },
+            {
+              "end": 78,
+              "id": "2020167685770739712",
+              "start": 66,
+              "username": "B_Sen114514"
+            },
+            {
+              "end": 95,
+              "id": "1817529169276026880",
+              "start": 79,
+              "username": "schale_12928345"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eTmklcXiFN",
+              "end": 154,
+              "expanded_url": "https://x.com/friedricew2hvr/status/2108768591680098692/photo/1",
+              "media_key": "3_2108768579147444224",
+              "start": 131,
+              "url": "https://t.co/eTmklcXiFN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108768591680098692",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108768579147444224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 110,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "1.占了  2.没有  3.棍母  4.@HR3EOO\n@tqtfdngjx @jzmyumikoudaiba @safrerkv @B_Sen114514 @schale_12928345    5.不知道啊\n6.不后悔，因为我借此认识到了那些心术不正的人了 https://t.co/eTmklcXiFN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T13:18:02.000Z",
+        "description": "💊｜🔪✋🏻🩸｜重抑重焦｜梦想是当心理委员 ｜友跨｜\n我叫相融       和我聊天：https://t.co/tpi8Vbpwcz\n                         tg群聊↓   主人@shunyuQAQ\n                        想和我扩列互fo可以私信我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 101,
+                "username": "shunyuQAQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiangrongTvT",
+                "end": 65,
+                "expanded_url": "https://t.me/xiangrongTvT",
+                "start": 42,
+                "url": "https://t.co/tpi8Vbpwcz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+6MOIrdnz1xcxM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+6MOIrdnz1xcxMjVl",
+                "start": 0,
+                "url": "https://t.co/1Djqu66g7u"
+              }
+            ]
+          }
+        },
+        "id": "2070858923431825408",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋楼顶",
+        "most_recent_tweet_id": "2108794921562112214",
+        "name": "🎀超絶最かわ🎀てんしちゃん",
+        "pinned_tweet_id": "2108174277392703642",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070858923431825408/1791457178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072540027268280320/nrwLJmD1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1722,
+          "following_count": 2050,
+          "like_count": 9172,
+          "listed_count": 1,
+          "media_count": 784,
+          "tweet_count": 3712
+        },
+        "url": "https://t.co/1Djqu66g7u",
+        "username": "safrerkv",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T01:43:14.000Z",
+        "description": "烤玉米https://t.co/y8W7UG2CHS留言区",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "3words.ngl.link/yueshi86156",
+                "end": 26,
+                "expanded_url": "https://3words.ngl.link/yueshi86156",
+                "start": 3,
+                "url": "https://t.co/y8W7UG2CHS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "people.com",
+                "end": 23,
+                "expanded_url": "http://www.people.com",
+                "start": 0,
+                "url": "https://t.co/dAg9GW5HXA"
+              }
+            ]
+          }
+        },
+        "id": "2089890624392536064",
+        "is_identity_verified": false,
+        "location": "北京玉泉山",
+        "most_recent_tweet_id": "2108776963389239753",
+        "name": "胡锦涛",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089890624392536064/1791107957",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108511183133343744/FRKypZrn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 677,
+          "following_count": 262,
+          "like_count": 1676,
+          "listed_count": 0,
+          "media_count": 143,
+          "tweet_count": 798
+        },
+        "url": "https://t.co/dAg9GW5HXA",
+        "username": "friedricew2hvr",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T20:11:53.000Z",
+        "description": "=穆穆(2.0)\n2012｜女\n发碎碎念的，可能负面帖子较多\n防炸号: @FNXEOO",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 36,
+                "username": "FNXEOO"
+              }
+            ]
+          }
+        },
+        "id": "2085457755243167744",
+        "is_identity_verified": false,
+        "location": "Your heart♡",
+        "most_recent_tweet_id": "2108794161109594248",
+        "name": "hr3eoo",
+        "pinned_tweet_id": "2106051480398799352",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085457755243167744/1790492663",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104104851718422528/ooGu9HWn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 343,
+          "following_count": 254,
+          "like_count": 9554,
+          "listed_count": 2,
+          "media_count": 91,
+          "tweet_count": 1512
+        },
+        "url": "",
+        "username": "HR3EOO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-02T06:29:16.000Z",
+        "description": "中华人民共和国国务院总理",
+        "id": "1907319341248385024",
+        "is_identity_verified": false,
+        "location": "北京中南海1号宾馆泳池处",
+        "most_recent_tweet_id": "2108787866801504719",
+        "name": "李克强",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907319341248385024/1789547128",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099413089368375296/A79L-C1K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1697,
+          "following_count": 114,
+          "like_count": 7159,
+          "listed_count": 4,
+          "media_count": 5,
+          "tweet_count": 2215
+        },
+        "url": "",
+        "username": "tqtfdngjx",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T14:29:10.000Z",
+        "description": "江澤民（1926年8月17日—2022年11月30日），江蘇揚州人，中國共產黨、中華人民共和國前最高領導人，原正國級領導人，1989年成為中國共產黨中央委員會總書記和第三代中央領導集體核心。曾經在1989年至2005年間出任中共中央軍委主席、國家軍委主席；1993年至2003年間出任中華人民共和國主席等職務。",
+        "id": "2106028205236682752",
+        "is_identity_verified": false,
+        "location": "蛤蟆窝",
+        "most_recent_tweet_id": "2108783753388511256",
+        "name": "江泽民",
+        "pinned_tweet_id": "2107677222471647572",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106033959876378625/guNVDQNq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 343,
+          "following_count": 46,
+          "like_count": 938,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 400
+        },
+        "url": "",
+        "username": "jzmyumikoudaiba",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T16:08:20.000Z",
+        "description": "前中共中央总书记\n前国家主席\n前中央军委主席",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "people.com.cn",
+                "end": 23,
+                "expanded_url": "http://people.com.cn",
+                "start": 0,
+                "url": "https://t.co/GRq3AZv50e"
+              }
+            ]
+          }
+        },
+        "id": "2020167685770739712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108780548625674751",
+        "name": "涛",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020167685770739712/1790848188",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104565153530572800/3mlqyy1m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 286,
+          "following_count": 645,
+          "like_count": 712,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 678
+        },
+        "url": "https://t.co/GRq3AZv50e",
+        "username": "B_Sen114514",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-28T11:55:05.000Z",
+        "description": "ごく普通の中国籍の大学生🇨🇳\nでも，日本は好きなんだけど🇯🇵【AI翻訳】\nJDM🚗鉄道🚆アニメ📺好き!\nでも，政治なんて話はやめた方がいい……😔\n今の願いは日本人と友達になることです！👫\n日中友好を応援する皆さんを歓迎しますよ!🌍\n互fo OK👫|ロボットNG🤖❌",
+        "id": "1817529169276026880",
+        "is_identity_verified": false,
+        "location": "中華人民共和国 東北地方",
+        "most_recent_tweet_id": "2108786783538536645",
+        "name": "杏仁ぐるぐる🌾🌼",
+        "pinned_tweet_id": "2108490982022893748",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1817529169276026880/1781846655",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102313035574697984/kcPe5oBx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 119,
+          "following_count": 144,
+          "like_count": 21475,
+          "listed_count": 0,
+          "media_count": 157,
+          "tweet_count": 1495
+        },
+        "url": "",
+        "username": "schale_12928345",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2102390344201666560",
+        "3_2102390716249079808",
+        "3_2102390779675287552",
+        "3_2102390901926760448"
+      ]
+    },
+    "author_id": "2070858923431825408",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2102391059527733589",
+    "created_at": "2026-09-22T13:34:23.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T14:34:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2102391059527733589"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/0pjfSo6RSM",
+          "end": 87,
+          "expanded_url": "https://x.com/safrerkv/status/2102391059527733589/photo/1",
+          "media_key": "3_2102390344201666560",
+          "start": 64,
+          "url": "https://t.co/0pjfSo6RSM"
+        },
+        {
+          "display_url": "pic.x.com/0pjfSo6RSM",
+          "end": 87,
+          "expanded_url": "https://x.com/safrerkv/status/2102391059527733589/photo/1",
+          "media_key": "3_2102390716249079808",
+          "start": 64,
+          "url": "https://t.co/0pjfSo6RSM"
+        },
+        {
+          "display_url": "pic.x.com/0pjfSo6RSM",
+          "end": 87,
+          "expanded_url": "https://x.com/safrerkv/status/2102391059527733589/photo/1",
+          "media_key": "3_2102390779675287552",
+          "start": 64,
+          "url": "https://t.co/0pjfSo6RSM"
+        },
+        {
+          "display_url": "pic.x.com/0pjfSo6RSM",
+          "end": 87,
+          "expanded_url": "https://x.com/safrerkv/status/2102391059527733589/photo/1",
+          "media_key": "3_2102390901926760448",
+          "start": 64,
+          "url": "https://t.co/0pjfSo6RSM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102391059527733589",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2102390344201666560"
+      },
+      {
+        "media_key": "3_2102390716249079808"
+      },
+      {
+        "media_key": "3_2102390779675287552"
+      },
+      {
+        "media_key": "3_2102390901926760448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "摸摸你 一定一定要和你的对象坚持下去哦 不知道 没搞过喵 w4 但是现在掉到w1了喵（因为不怎么看提问箱 所以回的很慢TvT） https://t.co/0pjfSo6RSM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1436,
+        "media_key": "3_2102390344201666560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS0w4Q1aAAAysRi.jpg",
+        "width": 645
+      },
+      {
+        "height": 1436,
+        "media_key": "3_2102390716249079808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS0xN60bAAAnOrm.jpg",
+        "width": 645
+      },
+      {
+        "height": 1436,
+        "media_key": "3_2102390779675287552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS0xRnGaIAA4am_.jpg",
+        "width": 645
+      },
+      {
+        "height": 1436,
+        "media_key": "3_2102390901926760448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS0xYuhbkAAgpYt.jpg",
+        "width": 645
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102390344201666560",
+            "3_2102390716249079808",
+            "3_2102390779675287552",
+            "3_2102390901926760448"
+          ]
+        },
+        "author_id": "2070858923431825408",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2102391059527733589",
+        "created_at": "2026-09-22T13:34:23.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T14:34:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102391059527733589"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0pjfSo6RSM",
+              "end": 87,
+              "expanded_url": "https://x.com/safrerkv/status/2102391059527733589/photo/1",
+              "media_key": "3_2102390344201666560",
+              "start": 64,
+              "url": "https://t.co/0pjfSo6RSM"
+            },
+            {
+              "display_url": "pic.x.com/0pjfSo6RSM",
+              "end": 87,
+              "expanded_url": "https://x.com/safrerkv/status/2102391059527733589/photo/1",
+              "media_key": "3_2102390716249079808",
+              "start": 64,
+              "url": "https://t.co/0pjfSo6RSM"
+            },
+            {
+              "display_url": "pic.x.com/0pjfSo6RSM",
+              "end": 87,
+              "expanded_url": "https://x.com/safrerkv/status/2102391059527733589/photo/1",
+              "media_key": "3_2102390779675287552",
+              "start": 64,
+              "url": "https://t.co/0pjfSo6RSM"
+            },
+            {
+              "display_url": "pic.x.com/0pjfSo6RSM",
+              "end": 87,
+              "expanded_url": "https://x.com/safrerkv/status/2102391059527733589/photo/1",
+              "media_key": "3_2102390901926760448",
+              "start": 64,
+              "url": "https://t.co/0pjfSo6RSM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102391059527733589",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2102390344201666560"
+          },
+          {
+            "media_key": "3_2102390716249079808"
+          },
+          {
+            "media_key": "3_2102390779675287552"
+          },
+          {
+            "media_key": "3_2102390901926760448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "摸摸你 一定一定要和你的对象坚持下去哦 不知道 没搞过喵 w4 但是现在掉到w1了喵（因为不怎么看提问箱 所以回的很慢TvT） https://t.co/0pjfSo6RSM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T13:18:02.000Z",
+        "description": "💊/🔪/中国人/心理疾病/女/音游/gal/泛性恋 我叫相融 会发梗图or大份    提问箱↓ 诡秘@kris_dreammer 想和我扩列可以私信我 互fo也请私信喵",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 50,
+                "username": "kris_dreammer"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/angelkawaii911…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/angelkawaii91133",
+                "start": 0,
+                "url": "https://t.co/dP9tur3nOF"
+              }
+            ]
+          }
+        },
+        "id": "2070858923431825408",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋楼顶",
+        "most_recent_tweet_id": "2102391059527733589",
+        "name": "🎀超絶最かわ🎀てんしちゃん",
+        "pinned_tweet_id": "2099054219856883717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070858923431825408/1782967118",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072540027268280320/nrwLJmD1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1040,
+          "following_count": 1326,
+          "like_count": 4846,
+          "listed_count": 0,
+          "media_count": 505,
+          "tweet_count": 1720
+        },
+        "url": "https://t.co/dP9tur3nOF",
+        "username": "safrerkv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

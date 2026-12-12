@@ -1,0 +1,454 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109177597380988928",
+        "3_2109177597406142464",
+        "3_2109177597376790528"
+      ],
+      "media_source_tweet_id": [
+        "2109177602661556453",
+        "2109177602661556453",
+        "2109177602661556453"
+      ]
+    },
+    "author_id": "2070858923431825408",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2109179701021343847",
+    "created_at": "2026-10-11T07:10:02.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T08:10:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109179701021343847"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2081854166193057792",
+          "start": 3,
+          "username": "shunyuQAQ"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Bur8qVfPtt",
+          "end": 43,
+          "expanded_url": "https://x.com/shunyuQAQ/status/2109177602661556453/photo/1",
+          "media_key": "3_2109177597380988928",
+          "start": 20,
+          "url": "https://t.co/Bur8qVfPtt"
+        },
+        {
+          "display_url": "pic.x.com/Bur8qVfPtt",
+          "end": 43,
+          "expanded_url": "https://x.com/shunyuQAQ/status/2109177602661556453/photo/1",
+          "media_key": "3_2109177597406142464",
+          "start": 20,
+          "url": "https://t.co/Bur8qVfPtt"
+        },
+        {
+          "display_url": "pic.x.com/Bur8qVfPtt",
+          "end": 43,
+          "expanded_url": "https://x.com/shunyuQAQ/status/2109177602661556453/photo/1",
+          "media_key": "3_2109177597376790528",
+          "start": 20,
+          "url": "https://t.co/Bur8qVfPtt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109179701021343847",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2109177597380988928"
+      },
+      {
+        "media_key": "3_2109177597406142464"
+      },
+      {
+        "media_key": "3_2109177597376790528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109177602661556453",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shunyuQAQ: 自介（？ https://t.co/Bur8qVfPtt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 534,
+        "media_key": "3_2109177597380988928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUVN2ZQbEAAZ0ww.jpg",
+        "width": 561
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2109177597406142464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUVN2ZWa4AAVzDU.jpg",
+        "width": 1152
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109177597376790528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUVN2ZPbAAAh_EP.jpg",
+        "width": 1065
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109177597380988928",
+            "3_2109177597406142464",
+            "3_2109177597376790528"
+          ],
+          "media_source_tweet_id": [
+            "2109177602661556453",
+            "2109177602661556453",
+            "2109177602661556453"
+          ]
+        },
+        "author_id": "2070858923431825408",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109179701021343847",
+        "created_at": "2026-10-11T07:10:02.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T08:10:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109179701021343847"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2081854166193057792",
+              "start": 3,
+              "username": "shunyuQAQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bur8qVfPtt",
+              "end": 43,
+              "expanded_url": "https://x.com/shunyuQAQ/status/2109177602661556453/photo/1",
+              "media_key": "3_2109177597380988928",
+              "start": 20,
+              "url": "https://t.co/Bur8qVfPtt"
+            },
+            {
+              "display_url": "pic.x.com/Bur8qVfPtt",
+              "end": 43,
+              "expanded_url": "https://x.com/shunyuQAQ/status/2109177602661556453/photo/1",
+              "media_key": "3_2109177597406142464",
+              "start": 20,
+              "url": "https://t.co/Bur8qVfPtt"
+            },
+            {
+              "display_url": "pic.x.com/Bur8qVfPtt",
+              "end": 43,
+              "expanded_url": "https://x.com/shunyuQAQ/status/2109177602661556453/photo/1",
+              "media_key": "3_2109177597376790528",
+              "start": 20,
+              "url": "https://t.co/Bur8qVfPtt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109179701021343847",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109177597380988928"
+          },
+          {
+            "media_key": "3_2109177597406142464"
+          },
+          {
+            "media_key": "3_2109177597376790528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109177602661556453",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shunyuQAQ: 自介（？ https://t.co/Bur8qVfPtt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109177597380988928",
+            "3_2109177597406142464",
+            "3_2109177597376790528"
+          ]
+        },
+        "author_id": "2081854166193057792",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109177602661556453",
+        "created_at": "2026-10-11T07:01:41.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T08:01:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109177602661556453"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bur8qVfPtt",
+              "end": 28,
+              "expanded_url": "https://x.com/shunyuQAQ/status/2109177602661556453/photo/1",
+              "media_key": "3_2109177597380988928",
+              "start": 5,
+              "url": "https://t.co/Bur8qVfPtt"
+            },
+            {
+              "display_url": "pic.x.com/Bur8qVfPtt",
+              "end": 28,
+              "expanded_url": "https://x.com/shunyuQAQ/status/2109177602661556453/photo/1",
+              "media_key": "3_2109177597406142464",
+              "start": 5,
+              "url": "https://t.co/Bur8qVfPtt"
+            },
+            {
+              "display_url": "pic.x.com/Bur8qVfPtt",
+              "end": 28,
+              "expanded_url": "https://x.com/shunyuQAQ/status/2109177602661556453/photo/1",
+              "media_key": "3_2109177597376790528",
+              "start": 5,
+              "url": "https://t.co/Bur8qVfPtt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109177602661556453",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109177597380988928"
+          },
+          {
+            "media_key": "3_2109177597406142464"
+          },
+          {
+            "media_key": "3_2109177597376790528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 38,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "自介（？ https://t.co/Bur8qVfPtt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T13:18:02.000Z",
+        "description": "💊｜🔪✋🏻🩸｜重抑重焦｜梦想是当心理委员 ｜友跨｜\n我叫相融       和我聊天：https://t.co/tpi8Vbpwcz\n                         tg群聊↓   主人@shunyuQAQ\n                        想和我扩列互fo可以私信我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 101,
+                "username": "shunyuQAQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiangrongTvT",
+                "end": 65,
+                "expanded_url": "https://t.me/xiangrongTvT",
+                "start": 42,
+                "url": "https://t.co/tpi8Vbpwcz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+6MOIrdnz1xcxM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+6MOIrdnz1xcxMjVl",
+                "start": 0,
+                "url": "https://t.co/1Djqu66g7u"
+              }
+            ]
+          }
+        },
+        "id": "2070858923431825408",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋楼顶",
+        "most_recent_tweet_id": "2109179701021343847",
+        "name": "🎀超絶最かわ🎀てんしちゃん",
+        "pinned_tweet_id": "2108174277392703642",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070858923431825408/1791457178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072540027268280320/nrwLJmD1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1737,
+          "following_count": 2072,
+          "like_count": 9346,
+          "listed_count": 1,
+          "media_count": 800,
+          "tweet_count": 3803
+        },
+        "url": "https://t.co/1Djqu66g7u",
+        "username": "safrerkv",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-27T21:28:40.000Z",
+        "description": "互fo小窗查成分｜推文都是梦话想到啥说啥｜主人@safrerkv｜友跨｜友同",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 23,
+                "username": "safrerkv"
+              }
+            ]
+          }
+        },
+        "id": "2081854166193057792",
+        "is_identity_verified": false,
+        "location": "5.2km",
+        "most_recent_tweet_id": "2109177602661556453",
+        "name": "瞬雨",
+        "pinned_tweet_id": "2109177602661556453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081854166193057792/1785187908",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093619255745085441/fnbaIHoX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 222,
+          "following_count": 175,
+          "like_count": 495,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 329
+        },
+        "url": "",
+        "username": "shunyuQAQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

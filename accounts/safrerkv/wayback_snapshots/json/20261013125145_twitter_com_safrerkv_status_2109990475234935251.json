@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2070858923431825408",
+    "conversation_id": "2109926939792384006",
+    "created_at": "2026-10-13T12:51:45.000Z",
+    "display_text_range": [
+      17,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T13:51:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109990475234935251"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1872205117686181888",
+          "start": 0,
+          "username": "GretelHans26277"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109990475234935251",
+    "in_reply_to_user_id": "1872205117686181888",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109926939792384006",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GretelHans26277 还有高手啊我去"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 972,
+        "media_key": "3_2109926899539718145",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUf3VhUbMAEtB75.jpg",
+        "width": 2160
+      },
+      {
+        "height": 972,
+        "media_key": "3_2109926913745805312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUf3WWPa4AAvTey.jpg",
+        "width": 2160
+      },
+      {
+        "height": 972,
+        "media_key": "3_2109926925854732289",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUf3XDWacAEna5i.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2070858923431825408",
+        "conversation_id": "2109926939792384006",
+        "created_at": "2026-10-13T12:51:45.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T13:51:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109990475234935251"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1872205117686181888",
+              "start": 0,
+              "username": "GretelHans26277"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109990475234935251",
+        "in_reply_to_user_id": "1872205117686181888",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109926939792384006",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GretelHans26277 还有高手啊我去"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109926899539718145",
+            "3_2109926913745805312",
+            "3_2109926925854732289"
+          ]
+        },
+        "author_id": "1872205117686181888",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          }
+        ],
+        "conversation_id": "2109926939792384006",
+        "created_at": "2026-10-13T08:39:17.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T09:39:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109926939792384006"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VSRvxLKI69",
+              "end": 107,
+              "expanded_url": "https://x.com/GretelHans26277/status/2109926939792384006/photo/1",
+              "media_key": "3_2109926899539718145",
+              "start": 84,
+              "url": "https://t.co/VSRvxLKI69"
+            },
+            {
+              "display_url": "pic.x.com/VSRvxLKI69",
+              "end": 107,
+              "expanded_url": "https://x.com/GretelHans26277/status/2109926939792384006/photo/1",
+              "media_key": "3_2109926913745805312",
+              "start": 84,
+              "url": "https://t.co/VSRvxLKI69"
+            },
+            {
+              "display_url": "pic.x.com/VSRvxLKI69",
+              "end": 107,
+              "expanded_url": "https://x.com/GretelHans26277/status/2109926939792384006/photo/1",
+              "media_key": "3_2109926925854732289",
+              "start": 84,
+              "url": "https://t.co/VSRvxLKI69"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109926939792384006",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109926899539718145"
+          },
+          {
+            "media_key": "3_2109926913745805312"
+          },
+          {
+            "media_key": "3_2109926925854732289"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 27277,
+          "like_count": 121,
+          "quote_count": 1,
+          "reply_count": 50,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽！！！最新情报来了！！！\n没想到真白花音（白菜）是这种人？\n看看这充满虎狼之词的台词，对自己粉丝冷淡切割，对自己老板无限谄媚在YouTube能说这个？太明显了吧？ https://t.co/VSRvxLKI69"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T13:18:02.000Z",
+        "description": "💊｜🔪✋🏻🩸｜重抑重焦｜梦想是当心理委员 ｜友跨｜\n我叫相融       和我聊天：https://t.co/tpi8Vbpwcz\n                         tg群聊↓   主人@shunyuQAQ\n                        想和我扩列互fo可以私信我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 101,
+                "username": "shunyuQAQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiangrongTvT",
+                "end": 65,
+                "expanded_url": "https://t.me/xiangrongTvT",
+                "start": 42,
+                "url": "https://t.co/tpi8Vbpwcz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+6MOIrdnz1xcxM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+6MOIrdnz1xcxMjVl",
+                "start": 0,
+                "url": "https://t.co/1Djqu66g7u"
+              }
+            ]
+          }
+        },
+        "id": "2070858923431825408",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋楼顶",
+        "most_recent_tweet_id": "2109990475234935251",
+        "name": "🎀超絶最かわ🎀てんしちゃん",
+        "pinned_tweet_id": "2108174277392703642",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070858923431825408/1791457178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072540027268280320/nrwLJmD1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1746,
+          "following_count": 2089,
+          "like_count": 9636,
+          "listed_count": 1,
+          "media_count": 810,
+          "tweet_count": 3916
+        },
+        "url": "https://t.co/1Djqu66g7u",
+        "username": "safrerkv",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-26T08:57:54.000Z",
+        "description": "我分享有趣的图片文字视频动图，请关注我\n如若侵权请私信联系",
+        "id": "1872205117686181888",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2109990475247800639",
+        "name": "Christine Hansel",
+        "pinned_tweet_id": "2104970200571633840",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1872205117686181888/1789881968",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105132779382222848/uTbpW-tm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2921,
+          "following_count": 4543,
+          "like_count": 20708,
+          "listed_count": 0,
+          "media_count": 448,
+          "tweet_count": 4445
+        },
+        "url": "",
+        "username": "GretelHans26277",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
